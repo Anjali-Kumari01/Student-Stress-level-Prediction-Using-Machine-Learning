@@ -1,0 +1,202 @@
+Age Group,Gender,Course / Program,Year of Study,Average Study Hours per Day,Number of Assignments per week,"Academic Pressure level (0 -10)
+(0 = no pressure, 10 = extreme pressure)",Average sleep duration,Physical activity frequency,Screen time per day,"Mood level (1 -10)
+(1 = very bad mood, 10 = excellent mood)",Do you experience panic or anxiety attacks?,How often do you feel overwhelmed?,Do you receive emotional/mental support from family/friends?,Have you faced any stressful event recently?,Participation in social activities,Financial Pressure,Relationship Problem,Hostel/PG/Flat Engagement Issues,Overall Stress level  (scale 1-10),Do u consider yourself under high stress?,Do you have physical Symptoms due to stress?
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,9,more than 8 hrs,never,more than 6 hrs,5,yes,rarely,yes,yes,sometimes,Yes,No,Yes,10,Yes,No
+22-24,Female,B.Tech,3rd year,2-4 hrs,0-2,8,6-8 hrs,3-5 times a week,more than 6 hrs,3,yes,rarely,No,yes,rarely,Yes,Yes,Yes,8,Yes,Yes
+19 -21,Male,B.Tech,Final Year,4-6 hrs,6-8,8,6-8 hrs,3-5 times a week,4-6 hrs,7,No,sometimes,yes,No,often,No,No,No,5,No,No
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,1,4-6 hrs,1-2 times a week,4-6 hrs,5,No,rarely,yes,yes,sometimes,No,No,No,5,Yes,Yes
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,6,4-6 hrs,1-2 times a week,4-6 hrs,5,yes,sometimes,yes,yes,never,No,No,No,9,Yes,No
+16 -18,Female,B.Tech,3rd year,1-2 hrs,3-5,10,6-8 hrs,1-2 times a week,4-6 hrs,10,yes,never,yes,yes,sometimes,Yes,No,Yes,9,Yes,Yes
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,10,6-8 hrs,1-2 times a week,4-6 hrs,10,No,rarely,yes,yes,rarely,No,No,No,5,No,No
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,7,more than 8 hrs,daily,2-4 hrs,8,No,sometimes,yes,No,often,Yes,No,Yes,6,No,No
+19 -21,Male,B.Tech,3rd year,1-2 hrs,0-2,10,6-8 hrs,1-2 times a week,more than 6 hrs,7,No,rarely,yes,No,rarely,No,No,No,7,No,No
+22-24,Male,B.Tech,3rd year,1-2 hrs,0-2,8,4-6 hrs,1-2 times a week,more than 6 hrs,7,yes,sometimes,yes,yes,sometimes,Yes,Yes,No,7,No,No
+22-24,Male,Other,2nd year,4-6 hrs,6-8,5,6-8 hrs,3-5 times a week,4-6 hrs,8,No,sometimes,yes,No,sometimes,No,No,No,4,No,No
+19 -21,Male,B.Tech,3rd year,4-6 hrs,0-2,10,more than 8 hrs,daily,more than 6 hrs,5,No,sometimes,No,yes,sometimes,No,Yes,No,9,Yes,Yes
+19 -21,Female,B.Tech,3rd year,2-4 hrs,3-5,6,6-8 hrs,1-2 times a week,2-4 hrs,8,No,sometimes,yes,yes,sometimes,No,No,No,5,No,No
+19 -21,Male,B.Tech,Final Year,4-6 hrs,0-2,8,6-8 hrs,daily,more than 6 hrs,7,No,rarely,yes,No,sometimes,No,No,No,3,No,No
+16 -18,Male,B.Tech,3rd year,4-6 hrs,0-2,8,6-8 hrs,daily,4-6 hrs,6,No,sometimes,yes,yes,sometimes,No,No,No,8,No,No
+19 -21,Male,B.Tech,3rd year,2-4 hrs,0-2,6,4-6 hrs,1-2 times a week,2-4 hrs,5,No,never,yes,No,rarely,Yes,No,No,7,No,No
+22-24,Female,BBA,Final Year,2-4 hrs,0-2,7,6-8 hrs,3-5 times a week,2-4 hrs,6,No,sometimes,yes,yes,sometimes,Yes,No,Yes,8,Yes,Yes
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,8,4-6 hrs,never,more than 6 hrs,7,yes,rarely,No,No,never,Yes,No,Yes,9,Yes,Yes
+22-24,Male,MBA,Final Year,4-6 hrs,6-8,2,less than 4 hrs,daily,4-6 hrs,7,No,often,No,No,often,No,Yes,Yes,9,No,Yes
+19 -21,Male,BBA,2nd year,1-2 hrs,0-2,5,4-6 hrs,1-2 times a week,2-4 hrs,10,No,often,yes,yes,rarely,Yes,Yes,No,6,No,No
+19 -21,Male,B.Tech,3rd year,1-2 hrs,3-5,9,less than 4 hrs,daily,less than 2 hrs,1,No,rarely,No,No,rarely,Yes,No,No,10,Yes,No
+19 -21,Female,Other,2nd year,2-4 hrs,3-5,5,6-8 hrs,3-5 times a week,4-6 hrs,7,No,sometimes,yes,No,sometimes,Yes,No,No,4,No,Yes
+19 -21,Male,B.Tech,3rd year,2-4 hrs,0-2,7,4-6 hrs,never,less than 2 hrs,5,No,often,yes,yes,never,Yes,Yes,Yes,8,Yes,Yes
+19 -21,Female,B.Tech,2nd year,1-2 hrs,3-5,8,4-6 hrs,1-2 times a week,4-6 hrs,3,yes,often,No,yes,sometimes,No,Yes,No,7,No,No
+16 -18,Male,B.Tech,1st year,4-6 hrs,3-5,0,4-6 hrs,1-2 times a week,4-6 hrs,4,No,rarely,yes,No,often,No,Yes,No,4,No,No
+19 -21,Male,B.Tech,1st year,1-2 hrs,3-5,10,4-6 hrs,never,less than 2 hrs,1,yes,sometimes,yes,yes,never,Yes,No,Yes,10,Yes,No
+16 -18,Male,B.Tech,1st year,2-4 hrs,3-5,10,less than 4 hrs,never,4-6 hrs,1,yes,often,yes,yes,never,No,No,No,10,Yes,No
+19 -21,Male,B.Tech,1st year,1-2 hrs,3-5,6,6-8 hrs,3-5 times a week,4-6 hrs,5,No,often,yes,yes,rarely,No,No,No,7,No,Yes
+19 -21,Male,B.Tech,2nd year,4-6 hrs,3-5,10,6-8 hrs,1-2 times a week,4-6 hrs,8,No,sometimes,yes,No,often,No,No,No,5,No,No
+19 -21,Male,B.Tech,2nd year,1-2 hrs,3-5,3,6-8 hrs,daily,more than 6 hrs,10,No,never,yes,No,rarely,No,No,No,2,No,No
+16 -18,Female,B.Tech,2nd year,2-4 hrs,0-2,7,4-6 hrs,1-2 times a week,more than 6 hrs,6,yes,sometimes,yes,yes,sometimes,Yes,No,No,9,Yes,No
+19 -21,Female,Other,2nd year,1-2 hrs,0-2,8,6-8 hrs,never,more than 6 hrs,4,No,often,No,yes,often,Yes,Yes,No,9,Yes,No
+19 -21,Female,B.Tech,2nd year,2-4 hrs,0-2,10,4-6 hrs,1-2 times a week,4-6 hrs,6,No,sometimes,yes,yes,sometimes,No,No,No,7,No,No
+19 -21,Male,B.Tech,1st year,1-2 hrs,3-5,6,4-6 hrs,daily,4-6 hrs,6,No,sometimes,yes,yes,sometimes,Yes,Yes,No,5,No,No
+19 -21,Male,B.Tech,1st year,1-2 hrs,3-5,7,4-6 hrs,daily,2-4 hrs,5,No,rarely,yes,yes,sometimes,No,No,No,5,No,No
+19 -21,Female,B.Tech,2nd year,2-4 hrs,3-5,7,4-6 hrs,never,4-6 hrs,6,No,rarely,yes,yes,sometimes,No,No,No,8,No,No
+19 -21,Male,B.Tech,1st year,1-2 hrs,6-8,9,less than 4 hrs,daily,less than 2 hrs,5,No,rarely,yes,yes,sometimes,Yes,No,Yes,9,Yes,No
+16 -18,Male,B.Tech,1st year,2-4 hrs,0-2,6,4-6 hrs,3-5 times a week,4-6 hrs,8,No,sometimes,yes,yes,often,No,Yes,Yes,7,No,Yes
+16 -18,Male,B.Tech,1st year,2-4 hrs,0-2,5,6-8 hrs,daily,4-6 hrs,8,No,rarely,yes,No,rarely,No,No,No,3,No,No
+19 -21,Male,B.Tech,2nd year,2-4 hrs,0-2,8,4-6 hrs,daily,2-4 hrs,8,No,rarely,yes,yes,rarely,No,No,No,8,Yes,No
+19 -21,Male,B.Tech,2nd year,1-2 hrs,3-5,7,4-6 hrs,3-5 times a week,more than 6 hrs,8,No,sometimes,yes,No,rarely,No,No,No,6,No,No
+16 -18,Male,B.Tech,1st year,2-4 hrs,3-5,10,less than 4 hrs,never,less than 2 hrs,1,No,rarely,No,No,sometimes,No,No,No,10,No,No
+16 -18,Male,B.Tech,1st year,2-4 hrs,3-5,5,6-8 hrs,3-5 times a week,less than 2 hrs,10,No,rarely,yes,No,sometimes,No,No,No,2,No,No
+19 -21,Male,B.Tech,2nd year,1-2 hrs,0-2,2,6-8 hrs,1-2 times a week,2-4 hrs,8,No,rarely,yes,No,sometimes,No,No,No,2,No,No
+19 -21,Male,B.Tech,1st year,1-2 hrs,0-2,7,4-6 hrs,never,more than 6 hrs,7,No,sometimes,yes,yes,never,Yes,No,No,7,No,No
+19 -21,Female,B.Tech,2nd year,1-2 hrs,0-2,10,4-6 hrs,1-2 times a week,4-6 hrs,2,yes,sometimes,yes,No,sometimes,Yes,Yes,Yes,7,No,No
+19 -21,Female,B.Tech,1st year,1-2 hrs,3-5,6,4-6 hrs,3-5 times a week,more than 6 hrs,5,No,never,No,yes,sometimes,Yes,No,Yes,7,No,Yes
+19 -21,Female,Other,2nd year,1-2 hrs,3-5,5,4-6 hrs,never,2-4 hrs,8,yes,often,yes,yes,rarely,No,No,No,10,No,Yes
+19 -21,Male,B.Tech,1st year,1-2 hrs,0-2,3,4-6 hrs,3-5 times a week,more than 6 hrs,1,No,sometimes,yes,yes,sometimes,Yes,Yes,Yes,10,Yes,No
+16 -18,Male,B.Tech,2nd year,1-2 hrs,0-2,8,6-8 hrs,daily,more than 6 hrs,6,yes,rarely,yes,No,often,No,No,No,7,No,No
+16 -18,Male,B.Tech,1st year,1-2 hrs,0-2,10,more than 8 hrs,never,more than 6 hrs,1,yes,rarely,yes,yes,never,Yes,Yes,Yes,10,Yes,No
+19 -21,Male,B.Tech,1st year,2-4 hrs,3-5,3,4-6 hrs,never,2-4 hrs,8,No,rarely,yes,No,sometimes,No,No,No,2,No,No
+16 -18,Female,B.Tech,1st year,2-4 hrs,3-5,8,4-6 hrs,daily,4-6 hrs,7,yes,rarely,yes,yes,rarely,No,No,No,6,No,No
+19 -21,Male,B.Tech,1st year,2-4 hrs,3-5,7,4-6 hrs,1-2 times a week,2-4 hrs,6,yes,rarely,yes,No,rarely,No,Yes,No,8,Yes,No
+16 -18,Male,B.Tech,1st year,1-2 hrs,0-2,5,4-6 hrs,never,2-4 hrs,5,No,never,yes,No,never,Yes,No,No,5,No,No
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,8,4-6 hrs,daily,more than 6 hrs,9,yes,rarely,yes,yes,rarely,Yes,Yes,Yes,9,Yes,Yes
+19 -21,Female,B.Tech,2nd year,2-4 hrs,3-5,6,4-6 hrs,1-2 times a week,less than 2 hrs,5,No,never,yes,yes,often,No,No,No,4,No,No
+19 -21,Male,B.Tech,2nd year,2-4 hrs,3-5,9,less than 4 hrs,3-5 times a week,less than 2 hrs,4,No,sometimes,yes,No,sometimes,No,No,No,6,No,No
+19 -21,Female,B.Tech,3rd year,2-4 hrs,0-2,6,less than 4 hrs,1-2 times a week,less than 2 hrs,7,No,rarely,No,No,rarely,No,No,No,6,No,No
+19 -21,Female,B.Tech,3rd year,2-4 hrs,0-2,6,6-8 hrs,1-2 times a week,2-4 hrs,7,yes,rarely,yes,No,rarely,No,No,No,3,No,No
+19 -21,Male,B.Tech,1st year,1-2 hrs,3-5,8,6-8 hrs,3-5 times a week,more than 6 hrs,4,No,rarely,yes,yes,rarely,Yes,Yes,Yes,7,No,No
+19 -21,Male,B.Tech,2nd year,1-2 hrs,0-2,6,6-8 hrs,1-2 times a week,2-4 hrs,8,No,sometimes,yes,No,rarely,No,No,No,1,No,No
+16 -18,Male,B.Tech,1st year,2-4 hrs,0-2,4,4-6 hrs,never,more than 6 hrs,5,yes,rarely,yes,yes,sometimes,Yes,No,No,6,Yes,No
+19 -21,Female,B.Tech,2nd year,1-2 hrs,0-2,10,4-6 hrs,never,2-4 hrs,5,yes,often,No,yes,sometimes,No,Yes,Yes,8,Yes,Yes
+19 -21,Male,B.Tech,1st year,2-4 hrs,3-5,8,6-8 hrs,daily,4-6 hrs,5,No,never,No,No,sometimes,No,Yes,No,11,No,No
+19 -21,Male,B.Tech,1st year,2-4 hrs,3-5,4,4-6 hrs,1-2 times a week,more than 6 hrs,5,No,sometimes,No,yes,sometimes,Yes,Yes,No,7,No,No
+19 -21,Male,B.Tech,1st year,2-4 hrs,0-2,2,6-8 hrs,1-2 times a week,4-6 hrs,8,No,sometimes,yes,No,never,No,No,No,3,No,No
+16 -18,Male,B.Tech,1st year,1-2 hrs,0-2,4,4-6 hrs,3-5 times a week,more than 6 hrs,11,No,rarely,yes,No,sometimes,No,No,No,8,No,No
+19 -21,Male,B.Tech,2nd year,1-2 hrs,3-5,10,4-6 hrs,3-5 times a week,4-6 hrs,0,No,sometimes,No,yes,never,No,Yes,No,10,No,No
+19 -21,Female,Other,1st year,2-4 hrs,3-5,5,6-8 hrs,daily,more than 6 hrs,7,yes,sometimes,yes,No,never,No,No,No,4,No,No
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,10,6-8 hrs,1-2 times a week,more than 6 hrs,10,No,rarely,yes,yes,often,Yes,No,No,1,No,No
+19 -21,Male,B.Tech,3rd year,1-2 hrs,0-2,5,6-8 hrs,1-2 times a week,4-6 hrs,8,No,rarely,yes,No,sometimes,Yes,No,No,3,No,No
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,10,6-8 hrs,1-2 times a week,4-6 hrs,10,No,sometimes,yes,No,sometimes,No,No,No,3,No,No
+19 -21,Male,B.Tech,3rd year,2-4 hrs,0-2,8,more than 8 hrs,3-5 times a week,2-4 hrs,5,No,often,yes,yes,sometimes,Yes,No,No,7,Yes,Yes
+19 -21,Male,BBA,2nd year,1-2 hrs,0-2,6,6-8 hrs,daily,2-4 hrs,5,No,sometimes,yes,yes,rarely,No,No,Yes,7,No,No
+19 -21,Female,B.Tech,2nd year,2-4 hrs,6-8,9,6-8 hrs,1-2 times a week,less than 2 hrs,8,No,often,yes,No,sometimes,Yes,No,No,8,No,No
+19 -21,Female,B.Tech,2nd year,1-2 hrs,3-5,10,4-6 hrs,1-2 times a week,2-4 hrs,6,No,often,No,No,rarely,Yes,No,No,7,No,No
+16 -18,Female,B.Tech,2nd year,1-2 hrs,6-8,10,4-6 hrs,never,more than 6 hrs,1,yes,never,yes,yes,rarely,Yes,No,Yes,10,Yes,No
+19 -21,Female,B.Tech,2nd year,1-2 hrs,0-2,8,4-6 hrs,never,4-6 hrs,5,No,often,yes,yes,often,No,No,Yes,8,Yes,Yes
+19 -21,Female,B.Tech,3rd year,2-4 hrs,3-5,8,4-6 hrs,1-2 times a week,4-6 hrs,5,yes,sometimes,No,yes,sometimes,Yes,No,Yes,8,Yes,Yes
+19 -21,Male,B.Tech,3rd year,1-2 hrs,0-2,5,more than 8 hrs,daily,more than 6 hrs,7,No,sometimes,yes,yes,rarely,No,No,No,3,No,No
+19 -21,Male,B.Tech,1st year,1-2 hrs,0-2,0,more than 8 hrs,daily,more than 6 hrs,10,No,sometimes,No,No,sometimes,Yes,No,No,0,No,No
+16 -18,Male,B.Tech,1st year,2-4 hrs,0-2,8,4-6 hrs,1-2 times a week,2-4 hrs,9,yes,rarely,yes,yes,rarely,Yes,No,No,5,No,No
+19 -21,Male,B.Tech,1st year,1-2 hrs,0-2,0,more than 8 hrs,daily,more than 6 hrs,10,No,never,yes,No,never,Yes,No,No,1,No,No
+19 -21,Male,B.Tech,1st year,1-2 hrs,3-5,10,more than 8 hrs,1-2 times a week,more than 6 hrs,10,No,sometimes,No,yes,never,Yes,Yes,Yes,10,No,No
+16 -18,Male,Other,1st year,1-2 hrs,0-2,8,more than 8 hrs,daily,more than 6 hrs,8,No,sometimes,yes,No,sometimes,No,Yes,No,7,Yes,No
+19 -21,Male,B.Tech,3rd year,1-2 hrs,3-5,7,4-6 hrs,3-5 times a week,4-6 hrs,6,No,sometimes,yes,No,sometimes,No,No,No,6,No,Yes
+19 -21,Female,B.Tech,3rd year,2-4 hrs,0-2,9,6-8 hrs,1-2 times a week,2-4 hrs,4,No,sometimes,No,yes,sometimes,No,Yes,No,5,No,No
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,8,6-8 hrs,never,more than 6 hrs,4,yes,often,yes,yes,rarely,Yes,No,Yes,8,Yes,Yes
+19 -21,Male,Other,Final Year,1-2 hrs,0-2,0,4-6 hrs,never,more than 6 hrs,10,yes,rarely,yes,yes,sometimes,Yes,Yes,No,6,No,No
+19 -21,Male,Other,Final Year,4-6 hrs,3-5,3,4-6 hrs,1-2 times a week,4-6 hrs,8,No,never,yes,No,sometimes,No,No,No,1,No,No
+19 -21,Male,Other,2nd year,1-2 hrs,3-5,6,4-6 hrs,never,2-4 hrs,6,No,rarely,yes,yes,never,No,Yes,No,6,No,No
+19 -21,Female,Other,2nd year,1-2 hrs,3-5,0,4-6 hrs,daily,less than 2 hrs,8,No,never,yes,No,rarely,No,No,No,4,No,No
+19 -21,Female,Other,2nd year,2-4 hrs,0-2,7,6-8 hrs,1-2 times a week,2-4 hrs,5,No,often,yes,No,sometimes,No,No,No,6,Yes,Yes
+19 -21,Female,Other,2nd year,4-6 hrs,0-2,7,4-6 hrs,daily,more than 6 hrs,5,No,sometimes,yes,yes,rarely,No,No,Yes,8,Yes,Yes
+22-24,Male,Other,2nd year,3-5 hrs,3-5,5,4-6 hrs,never,more than 6 hrs,4,No,sometimes,yes,No,sometimes,No,No,No,5,Yes,No
+19 -21,Male,B.Tech,Final Year,2-4 hrs,3-5,6,less than 4 hrs,1-2 times a week,4-6 hrs,8,No,rarely,yes,No,sometimes,No,No,No,3,No,No
+16 -18,Male,Other,2nd year,1-2 hrs,0-2,6,less than 4 hrs,1-2 times a week,2-4 hrs,5,No,rarely,No,No,rarely,Yes,Yes,No,5,No,No
+19 -21,Female,Other,2nd year,2-4 hrs,0-2,0,6-8 hrs,daily,2-4 hrs,10,No,sometimes,yes,yes,sometimes,No,No,No,5,No,Yes
+22-24,Male,B.Tech,Final Year,1-2 hrs,3-5,8,4-6 hrs,1-2 times a week,more than 6 hrs,4,yes,sometimes,yes,yes,sometimes,Yes,Yes,Yes,7,No,Yes
+22-24,Female,B.Tech,Final Year,2-4 hrs,3-5,10,4-6 hrs,1-2 times a week,4-6 hrs,5,No,often,yes,yes,often,No,No,No,8,Yes,No
+19 -21,Female,B.Tech,2nd year,2-4 hrs,0-2,4,6-8 hrs,never,4-6 hrs,8,yes,sometimes,No,yes,rarely,No,Yes,No,7,Yes,Yes
+19 -21,Female,Other,2nd year,1-2 hrs,3-5,7,less than 4 hrs,1-2 times a week,2-4 hrs,5,yes,sometimes,yes,yes,rarely,No,No,No,6,No,No
+19 -21,Female,Other,2nd year,1-2 hrs,0-2,5,6-8 hrs,1-2 times a week,4-6 hrs,6,No,sometimes,yes,No,often,No,No,No,4,No,No
+22-24,Female,B.Tech,Final Year,1-2 hrs,0-2,6,4-6 hrs,never,more than 6 hrs,5,No,rarely,yes,No,never,No,No,No,5,No,No
+19 -21,Female,Bsc biotechnology ,2nd year,1-2 hrs,0-2,8,4-6 hrs,never,2-4 hrs,2,yes,never,yes,yes,rarely,Yes,No,No,4,Yes,Yes
+19 -21,Female,B.Tech,Final Year,1-2 hrs,0-2,5,6-8 hrs,1-2 times a week,4-6 hrs,7,yes,often,No,yes,rarely,No,Yes,No,8,Yes,Yes
+19 -21,Female,B.Tech,Final Year,1-2 hrs,0-2,6,6-8 hrs,1-2 times a week,4-6 hrs,7,No,sometimes,yes,No,sometimes,No,No,No,5,No,No
+19 -21,Female,BBA,2nd year,1-2 hrs,3-5,5,4-6 hrs,daily,4-6 hrs,10,No,sometimes,yes,No,sometimes,No,No,Yes,4,No,No
+22-24,Female,Masters of english ,1st year,1-2 hrs,6-8,0,6-8 hrs,1-2 times a week,2-4 hrs,10,No,sometimes,yes,No,rarely,No,No,Yes,2,Yes,No
+19 -21,Female,BSc,2nd year,2-4 hrs,3-5,9,less than 4 hrs,never,4-6 hrs,1,yes,often,yes,yes,rarely,Yes,Yes,Yes,10,Yes,Yes
+19 -21,Female,Biotechnology ,2nd year,2-4 hrs,3-5,6,less than 4 hrs,1-2 times a week,2-4 hrs,4,yes,sometimes,No,yes,rarely,No,No,Yes,7,Yes,Yes
+22-24,Female,B.Tech,Final Year,2-4 hrs,0-2,9,less than 4 hrs,1-2 times a week,4-6 hrs,4,yes,often,yes,yes,rarely,No,Yes,No,8,Yes,No
+16 -18,Female,BSc,2nd year,1-2 hrs,3-5,7,6-8 hrs,1-2 times a week,2-4 hrs,5,No,sometimes,yes,No,rarely,No,No,No,2,No,No
+16 -18,Female,Bsc biotechnology,2nd year,1-2 hrs,3-5,10,more than 8 hrs,1-2 times a week,4-6 hrs,1,yes,never,yes,No,sometimes,No,No,No,5,No,No
+19 -21,Female,B.Tech,Final Year,2-4 hrs,3-5,10,4-6 hrs,1-2 times a week,more than 6 hrs,10,yes,rarely,yes,yes,never,Yes,No,No,10,No,No
+19 -21,Female,BSc,2nd year,2-4 hrs,0-2,4,4-6 hrs,never,4-6 hrs,2,yes,often,yes,yes,rarely,No,No,Yes,10,No,No
+19 -21,Female,B.Tech,3rd year,2-4 hrs,0-2,7,6-8 hrs,1-2 times a week,4-6 hrs,5,No,rarely,No,yes,rarely,No,No,Yes,7,No,No
+22-24,Female,B.Tech,Final Year,1-2 hrs,0-2,10,less than 4 hrs,1-2 times a week,more than 6 hrs,1,yes,often,yes,yes,rarely,Yes,Yes,Yes,10,Yes,Yes
+22-24,Female,BSc,2nd year,2-4 hrs,3-5,8,4-6 hrs,1-2 times a week,4-6 hrs,4,yes,sometimes,No,No,rarely,Yes,Yes,No,8,Yes,Yes
+19 -21,Female,BSc,2nd year,1-2 hrs,3-5,10,4-6 hrs,1-2 times a week,2-4 hrs,5,No,sometimes,No,yes,rarely,Yes,No,Yes,8,Yes,No
+19 -21,Female,BSc,2nd year,1-2 hrs,6-8,6,4-6 hrs,3-5 times a week,more than 6 hrs,8,No,sometimes,yes,No,sometimes,No,No,No,3,No,No
+19 -21,Female,BSc,2nd year,1-2 hrs,0-2,6,6-8 hrs,1-2 times a week,2-4 hrs,7,No,rarely,yes,No,rarely,No,No,No,3,No,No
+19 -21,Female,BSc,2nd year,2-4 hrs,0-2,6,6-8 hrs,daily,4-6 hrs,7,No,rarely,yes,No,sometimes,Yes,No,No,2,No,No
+19 -21,Female,B.Tech,1st year,1-2 hrs,3-5,8,4-6 hrs,never,2-4 hrs,5,No,sometimes,yes,No,sometimes,No,No,No,8,No,Yes
+19 -21,Female,BSc,2nd year,2-4 hrs,3-5,7.5,4-6 hrs,1-2 times a week,2-4 hrs,6,yes,sometimes,yes,yes,rarely,No,No,No,8,Yes,No
+16 -18,Female,B.Tech,1st year,1-2 hrs,6-8,6,4-6 hrs,daily,more than 6 hrs,5,yes,sometimes,yes,yes,sometimes,Yes,No,Yes,7,No,Yes
+19 -21,Female,B.Tech,1st year,1-2 hrs,0-2,6,4-6 hrs,1-2 times a week,more than 6 hrs,11,yes,often,No,yes,sometimes,No,No,Yes,7,No,No
+19 -21,Female,BSc,2nd year,1-2 hrs,0-2,7,4-6 hrs,1-2 times a week,2-4 hrs,4,yes,often,yes,No,rarely,Yes,No,No,7,Yes,Yes
+19 -21,Male,BSc,2nd year,1-2 hrs,0-2,5,6-8 hrs,daily,2-4 hrs,5,No,sometimes,No,No,rarely,Yes,No,No,5,No,No
+19 -21,Male,BSc,2nd year,2-4 hrs,0-2,7,6-8 hrs,3-5 times a week,more than 6 hrs,7,No,rarely,yes,No,often,No,No,No,0,No,No
+19 -21,Male,BSc,2nd year,2-4 hrs,3-5,3,6-8 hrs,1-2 times a week,more than 6 hrs,5,No,sometimes,yes,No,never,No,No,No,3,No,No
+22-24,Female,B.Tech,Final Year,2-4 hrs,0-2,8,6-8 hrs,never,4-6 hrs,5,yes,sometimes,yes,yes,sometimes,Yes,No,Yes,8,Yes,No
+20 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,6,more than 8 hrs,never,more than 6 hrs,6,yes,rarely,yes,yes,sometimes,Yes,No,Yes,5,Yes,No
+22-25,Female,B.Tech,3rd year,2-4 hrs,0-2,6,6-8 hrs,3-5 times a week,more than 6 hrs,6,yes,rarely,No,yes,rarely,Yes,Yes,Yes,5,Yes,Yes
+19 -21,Male,B.Tech,Final Year,2-4 hrs,6-9,6,6-8 hrs,3-5 times a week,4-6 hrs,6,No,sometimes,yes,No,often,No,No,No,5,No,No
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,6,4-6 hrs,1-2 times a week,4-6 hrs,6,No,rarely,yes,yes,sometimes,No,No,No,5,Yes,Yes
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,6,4-6 hrs,1-2 times a week,4-6 hrs,6,yes,sometimes,yes,yes,never,No,No,No,5,Yes,No
+17 -18,Female,B.Tech,3rd year,1-2 hrs,3-6,6,6-8 hrs,1-2 times a week,4-6 hrs,6,yes,never,yes,yes,sometimes,Yes,No,Yes,5,Yes,Yes
+19 -21,Female,B.Tech,3rd year,1-2 hrs,0-2,6,6-8 hrs,1-2 times a week,4-6 hrs,6,No,rarely,yes,yes,rarely,No,No,No,5,No,No
+22- 24,Female,BCA,2nd year,1-2 hrs,4,6,4-6 hours,1-2 times a week,More than 6 hrs,2,No,Often,No,Yes,Often,Yes,Yes,Yes,9,Yes,Yes
+16-18,Female,B.Tech,Final year,1-2 hrs,4,7,More than 8 hours,Rarely,4-6 hrs,3,No,Often,No,No,Sometimes,Yes,Yes,No,9,Yes,Yes
+16-18,Male,BBA,1st year,1-2 hrs,5,4,More than 8 hours,1-2 times a week,2-4 hrs,8,Yes,Sometimes,Yes,No,Often,No,No,No,4,No,No
+22- 24,Male,B.Tech,2nd year,1-2 hrs,5,6,Less than 4 hours,3-5 times a week,More than 6 hrs,4,No,Rarely,Yes,Yes,Never,Yes,No,No,6,No,Yes
+22-24,Female,B.Tech,1st year,4-6 hrs,8,7,6-8 hours,Rarely,2-4 hrs,7,No,Rarely,Yes,Yes,Often,No,No,Yes,4,No,No
+19-21,Male,BBA,1st year,6-8 hrs,5,5,4-6 hours,Daily,More than 6 hrs,3,Yes,Often,Yes,No,Rarely,No,Yes,No,7,Yes,Yes
+19-21,Male,BCA,Final year,6-8 hrs,5,10,4-6 hours,3-5 times a week,4-6 hrs,2,Yes,Always,No,Yes,Rarely,Yes,Yes,Yes,10,Yes,Yes
+22-24,Female,B.Tech,3rd year,2-4 hrs,4,7,Less than 4 hours,Rarely,Less than 2 hrs,4,No,Sometimes,No,No,Sometimes,Yes,No,No,6,No,Yes
+16-18,Male,B.Tech,1st year,1-2 hrs,4,4,6-8 hours,Daily,4-6 hrs,8,Yes,Rarely,Yes,No,Often,No,No,No,2,No,No
+22-24,Male,BBA,Final year,4-6 hrs,7,8,4-6 hours,Rarely,More than 6 hrs,3,No,Often,No,Yes,Never,Yes,No,Yes,8,Yes,Yes
+16-18,Female,BCA,2nd year,1-2 hrs,3,5,More than 8 hours,3-5 times a week,Less than 2 hrs,7,No,Rarely,Yes,No,Sometimes,No,No,No,3,No,No
+19-21,Female,B.Tech,3rd year,4-6 hrs,7,9,4-6 hours,Rarely,4-6 hrs,2,Yes,Always,No,Yes,Rarely,Yes,Yes,Yes,10,Yes,Yes
+19-21,Male,BBA,1st year,4-6 hrs,6,6,Less than 4 hours,Daily,More than 6 hrs,5,Yes,Sometimes,Yes,No,Often,No,No,No,5,No,No
+22-24,Male,B.Tech,Final year,4-6 hrs,8,8,6-8 hours,1-2 times a week,4-6 hrs,4,No,Often,No,No,Never,Yes,No,No,7,Yes,Yes
+16-18,Female,BCA,2nd year,1-2 hrs,4,3,More than 8 hours,Daily,Less than 2 hrs,8,No,Rarely,Yes,No,Often,No,No,No,2,No,No
+22-24,Female,B.Tech,3rd year,4-6 hrs,6,7,Less than 4 hours,Rarely,More than 6 hrs,2,Yes,Always,No,Yes,Rarely,Yes,Yes,Yes,10,Yes,Yes
+19-21,Male,BBA,Final year,1-2 hrs,5,8,6-8 hours,3-5 times a week,4-6 hrs,5,No,Sometimes,Yes,No,Sometimes,No,No,No,6,No,Yes
+22-24,Female,BCA,1st year,1-2 hrs,3,4,More than 8 hours,Daily,Less than 2 hrs,7,Yes,Rarely,Yes,No,Often,No,No,No,3,No,No
+16-18,Male,B.Tech,3rd year,4-6 hrs,6,6,4-6 hours,1-2 times a week,More than 6 hrs,4,No,Often,No,No,Rarely,Yes,No,Yes,8,Yes,Yes
+19-21,Female,BBA,2nd year,2-4 hrs,7,5,Less than 4 hours,Rarely,2-4 hrs,6,Yes,Sometimes,Yes,No,Sometimes,No,No,No,5,No,No
+22-24,Male,B.Tech,1st year,4-6 hrs,8,4,More than 8 hours,3-5 times a week,4-6 hrs,9,No,Never,Yes,No,Often,No,No,No,1,No,No
+22-24,Male,BCA,Final year,4-6 hrs,8,10,4-6 hours,Rarely,More than 6 hrs,1,Yes,Always,No,Yes,Never,Yes,Yes,Yes,10,Yes,Yes
+19-21,Female,B.Tech,3rd year,4-6 hrs,5,7,6-8 hours,Daily,4-6 hrs,6,No,Rarely,Yes,No,Sometimes,No,No,No,5,No,No
+16-18,Female,BBA,1st year,1-2 hrs,3,3,Less than 4 hours,1-2 times a week,Less than 2 hrs,7,Yes,Sometimes,Yes,No,Often,No,No,Yes,5,No,No
+16-18,Male,B.Tech,2nd year,4-6 hrs,6,5,More than 8 hours,Daily,4-6 hrs,8,No,Rarely,Yes,No,Sometimes,No,No,No,2,No,No
+22-24,Female,BCA,Final year,1-2 hrs,5,9,4-6 hours,Rarely,More than 6 hrs,2,Yes,Often,No,Yes,Rarely,Yes,No,Yes,9,Yes,Yes
+19-21,Male,BBA,3rd year,4-6 hrs,7,7,Less than 4 hours,3-5 times a week,4-6 hrs,3,No,Always,No,Yes,Never,Yes,No,No,9,Yes,Yes
+22-24,Male,B.Tech,1st year,4-6 hrs,8,5,6-8 hours,1-2 times a week,More than 6 hrs,6,Yes,Sometimes,Yes,No,Sometimes,No,No,No,5,No,No
+16-18,Female,BCA,2nd year,1-2 hrs,3,4,More than 8 hours,Daily,Less than 2 hrs,8,No,Rarely,Yes,No,Often,No,No,No,2,No,No
+19-21,Female,B.Tech,Final year,4-6 hrs,5,9,Less than 4 hours,Rarely,4-6 hrs,2,Yes,Always,No,Yes,Rarely,Yes,Yes,No,10,Yes,Yes
+22-24,Male,BBA,3rd year,4-6 hrs,6,6,6-8 hours,Daily,2-4 hrs,6,No,Sometimes,Yes,No,Sometimes,No,No,No,4,No,No
+22-24,Female,B.Tech,1st year,1-2 hrs,4,3,4-6 hours,3-5 times a week,4-6 hrs,7,Yes,Rarely,Yes,No,Often,No,No,No,3,No,No
+16-18,Male,BCA,Final year,4-6 hrs,8,10,Less than 4 hours,Rarely,More than 6 hrs,1,Yes,Always,No,Yes,Never,Yes,Yes,Yes,10,Yes,Yes
+19-21,Male,BBA,2nd year,4-6 hrs,7,6,6-8 hours,1-2 times a week,4-6 hrs,5,No,Sometimes,Yes,No,Sometimes,No,No,No,5,No,No
+22-24,Female,B.Tech,3rd year,1-2 hrs,5,8,Less than 4 hours,Daily,Less than 2 hrs,3,Yes,Often,No,Yes,Rarely,Yes,No,No,8,Yes,Yes
+16-18,Female,BCA,1st year,2-4 hrs,4,3,More than 8 hours,3-5 times a week,2-4 hrs,9,No,Never,Yes,No,Often,No,No,No,1,No,No
+22-24,Male,BBA,Final year,4-6 hrs,6,9,4-6 hours,Rarely,More than 6 hrs,2,Yes,Always,No,Yes,Never,Yes,Yes,Yes,10,Yes,Yes
+19-21,Female,B.Tech,2nd year,1-2 hrs,3,5,Less than 4 hours,Daily,4-6 hrs,5,No,Sometimes,Yes,No,Sometimes,No,No,No,5,No,No
+22-24,Male,BCA,3rd year,4-6 hrs,7,7,6-8 hours,1-2 times a week,More than 6 hrs,5,Yes,Often,No,No,Rarely,Yes,No,Yes,8,Yes,Yes
+16-18,Male,BBA,1st year,4-6 hrs,5,4,More than 8 hours,3-5 times a week,Less than 2 hrs,7,No,Rarely,Yes,No,Often,No,No,No,3,No,No
+22-24,Female,B.Tech,Final year,1-2 hrs,8,10,4-6 hours,Rarely,More than 6 hrs,1,Yes,Always,No,Yes,Never,Yes,Yes,Yes,10,Yes,Yes
+19-21,Female,BCA,3rd year,2-4 hrs,6,7,Less than 4 hours,Daily,2-4 hrs,3,No,Often,No,No,Sometimes,Yes,No,No,8,Yes,Yes
+22-24,Male,BBA,2nd year,6-8 hrs,4,5,6-8 hours,1-2 times a week,4-6 hrs,5,Yes,Sometimes,Yes,No,Rarely,No,No,No,6,No,Yes
+16-18,Male,B.Tech,1st year,1-3 hrs,3,4,More than 8 hours,Daily,Less than 2 hrs,9,No,Never,Yes,No,Often,No,No,No,1,No,No
+22-24,Female,BCA,Final year,4-6 hrs,7,9,4-6 hours,3-5 times a week,More than 6 hrs,2,Yes,Always,No,Yes,Never,Yes,No,Yes,10,Yes,Yes
+19-21,Male,BBA,3rd year,4-6 hrs,5,6,Less than 4 hours,Rarely,4-6 hrs,3,Yes,Often,No,Yes,Rarely,Yes,No,No,8,Yes,Yes
+22-24,Female,B.Tech,1st year,1-2 hrs,4,3,6-8 hours,Daily,2-4 hrs,7,No,Rarely,Yes,No,Sometimes,No,No,No,3,No,No
+16-18,Female,BCA,2nd year,2-4 hrs,6,5,More than 8 hours,1-2 times a week,Less than 2 hrs,9,No,Never,Yes,No,Often,No,No,No,1,No,No
+22-24,Male,BBA,Final year,4-6 hrs,8,10,4-6 hours,Rarely,More than 6 hrs,1,Yes,Always,No,Yes,Never,Yes,Yes,Yes,10,Yes,Yes
+19-21,Male,B.Tech,3rd year,4-6 hrs,7,7,Less than 4 hours,3-5 times a week,4-6 hrs,3,No,Always,No,Yes,Rarely,Yes,No,No,9,Yes,Yes
+22-24,Female,BCA,1st year,1-3 hrs,3,4,6-8 hours,Daily,Less than 2 hrs,8,Yes,Rarely,Yes,No,Often,No,No,No,2,No,No
+16-18,Female,BBA,2nd year,2-4 hrs,6,5,More than 8 hours,1-2 times a week,4-6 hrs,9,No,Never,Yes,No,Sometimes,No,No,No,1,No,No
+22-24,Male,B.Tech,Final year,4-6 hrs,7,9,4-6 hours,Rarely,More than 6 hrs,2,Yes,Always,No,Yes,Never,Yes,Yes,Yes,10,Yes,Yes
+19-21,Male,BCA,3rd year,4-6 hrs,5,7,Less than 4 hours,3-5 times a week,4-6 hrs,3,No,Always,No,Yes,Rarely,Yes,No,No,9,Yes,Yes
+22-24,Female,BBA,1st year,1-2 hrs,4,3,6-8 hours,Daily,Less than 2 hrs,7,No,Rarely,Yes,No,Often,No,No,No,3,No,No
+16-18,Male,B.Tech,2nd year,2-4 hrs,6,5,More than 8 hours,1-2 times a week,4-6 hrs,8,Yes,Rarely,Yes,No,Sometimes,No,No,No,2,No,No
+22-24,Male,BCA,Final year,4-6 hrs,8,10,4-6 hours,Rarely,More than 6 hrs,1,Yes,Always,No,Yes,Never,Yes,Yes,Yes,10,Yes,Yes
+19-21,Female,BBA,3rd year,4-6 hrs,7,8,Less than 4 hours,Daily,2-4 hrs,3,No,Often,No,Yes,Rarely,Yes,No,No,9,Yes,Yes
+22-24,Female,B.Tech,1st year,1-2 hrs,3,4,6-8 hours,3-5 times a week,Less than 2 hrs,7,Yes,Rarely,Yes,No,Often,No,No,No,3,No,No
